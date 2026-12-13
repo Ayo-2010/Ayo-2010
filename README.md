@@ -1,27 +1,121 @@
-# Abdullah Abdulwahab
+# Hi, I'm Abdullah 👋
 
-Front-end developer in Nigeria. I build complete, accessible websites with Nuxt, React and TypeScript, and ship them on Vercel.
+### Frontend Engineer | Vue.js, Nuxt, React & TypeScript | Full-Stack Development
 
-Most of my work is for organisations that need a proper front door: a school, a car dealership, a solar installer, a learning platform. I care about honest content, fast pages, and interfaces that still work on a phone with a weak connection.
+I build modern, responsive web applications that solve practical problems.
 
-## Selected work
+My primary focus is frontend engineering: creating accessible interfaces, reusable components, and reliable user experiences with **Vue, Nuxt, React, and TypeScript**. I also work across the application stack, integrating APIs, authentication, databases, and backend functionality to build complete products.
 
-| Project | What it does |
-| --- | --- |
-| **[codeIngot](https://github.com/Ayo-2010/codeIngot)** | Learn HTML, CSS and JavaScript by writing real code, with tests that check each lesson. [Live](https://codeingot.vercel.app) |
-| **[SunGrid](https://github.com/Ayo-2010/SunGrid)** | Solar company site with a load-first sizing calculator and structured quote requests. [Live](https://sungrid-gamma.vercel.app) |
-| **[Vantage Motors](https://github.com/Ayo-2010/dealership)** | Car dealership with visible naira pricing and WhatsApp-first enquiries. [Live](https://dealership-omega.vercel.app) |
-| **[Madrasah Al-Noor](https://github.com/Ayo-2010/madrasah)** | Islamic school site: programmes, admissions and a verified teacher directory. [Live](https://madrasah-murex.vercel.app) |
-| **[DARS](https://github.com/Ayo-2010/DARS)** | One institution, two paths: a morning school and an evening madrasah. [Live](https://dars-pink-two.vercel.app) |
-| **[MedCore Hospital](https://github.com/Ayo-2010/hospital)** | Hospital platform: public site, patient portal, clinician lists and role-guarded dashboards. [Live](https://medcore-lac.vercel.app) |
-| **[Portfolio](https://github.com/Ayo-2010/portfolio-page)** | My own site: 51 live demos, a printable CV and a job-description tailor. [Live](https://ayo-2010.github.io/portfolio-page/) |
+I enjoy turning complex requirements into interfaces that are clear, useful, and easy to maintain.
 
-## Toolbox
+- 🌍 Based in Nigeria
+- 💻 Focused on frontend engineering and full-stack application development
+- 🧩 Interested in SaaS platforms, dashboards, educational technology, and business applications
+- 🚀 Always learning, building, and improving
+- 🤝 Open to frontend opportunities and freelance projects
 
-`Nuxt 4` `Vue 3` `React 19` `TypeScript` `Tailwind CSS` `Firebase` `Node/Express` `Vercel`
+---
 
-## Currently
+## Tech Stack
 
-Open to junior front-end roles and to freelance website work for small organisations.
+**Frontend**
+- Vue.js
+- Nuxt
+- React
+- Next.js
+- TypeScript
+- JavaScript
+- Tailwind CSS
+- HTML & CSS
 
-The quickest way to reach me is the contact form on [my portfolio](https://ayo-2010.github.io/portfolio-page/).
+**Backend & Data**
+- Node.js
+- Express
+- Firebase
+- PostgreSQL
+- Prisma
+- REST APIs
+
+**Tools & Testing**
+- Git & GitHub
+- Vitest
+- Playwright
+- Vercel
+- Docker
+
+---
+
+## Selected Projects
+
+A selection of projects demonstrating my work across frontend engineering, application development, and business-focused solutions.
+
+### 🏥 MedCore Hospital
+**Healthcare Management Platform**
+
+A multi-role hospital platform featuring patient and clinician workspaces, appointment management, authentication, and administrative tools.
+
+**Highlights:** Nuxt 4 · TypeScript · PostgreSQL · Prisma · Authentication · REST APIs
+
+[View Repository](https://github.com/Ayo-2010/hospital) · [Live Demo](https://medcore-lac.vercel.app)
+
+### 💻 codeIngot
+**Interactive Coding and Learning Platform**
+
+A learning platform with an in-browser coding workspace, code preview, challenges, quizzes, and learning progress synchronization.
+
+**Highlights:** Nuxt 4 · Vue · TypeScript · Firebase · Vitest · Playwright
+
+[View Repository](https://github.com/Ayo-2010/codeIngot) · [Live Demo](https://codeingot.vercel.app)
+
+### ☀️ SunGrid Energy
+**Solar Business Website and Management Platform**
+
+A solar energy platform featuring product catalogues, an interactive sizing calculator, quote requests, and administrative tools for managing business operations.
+
+**Highlights:** Nuxt 4 · TypeScript · Tailwind CSS · Dashboard Development
+
+[View Repository](https://github.com/Ayo-2010/SunGrid) · [Live Demo](https://sungrid-gamma.vercel.app)
+
+### 🚗 Vantage Motors
+**Automotive Dealership Website**
+
+A dealership platform showcasing vehicles with transparent naira pricing and a WhatsApp-focused customer enquiry experience.
+
+**Highlights:** Responsive Design · Vehicle Listings · Customer Enquiries
+
+[View Repository](https://github.com/Ayo-2010/dealership) · [Live Demo](https://dealership-omega.vercel.app)
+
+### 🎓 DARS
+**School and Madrasah Website**
+
+An institutional website with dedicated school and madrasah experiences, programme information, teacher directories, and enquiry functionality.
+
+**Highlights:** Next.js · React · TypeScript · Responsive Design
+
+[View Repository](https://github.com/Ayo-2010/DARS) · [Live Demo](https://dars-pink-two.vercel.app)
+
+---
+
+## What I Can Build
+
+- Responsive websites for businesses and organisations
+- Web applications and administrative dashboards
+- SaaS platforms and multi-role portals
+- Interactive interfaces and reusable component systems
+- API integrations and data-driven applications
+- Educational platforms and management systems
+- E-commerce and business workflow solutions
+
+---
+
+## Let's Connect
+
+I'm interested in collaborating with developers, businesses, and teams building useful products.
+
+- **GitHub:** [@Ayo-2010](https://github.com/Ayo-2010)
+- **Portfolio:** [View my portfolio](https://ayo-2010.github.io/portfolio-page/)
+- **LinkedIn:** [Connect with me](https://www.linkedin.com/)
+
+---
+
+*Building useful things, one project at a time.*
