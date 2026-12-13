@@ -114,7 +114,7 @@ I'm interested in collaborating with developers, businesses, and teams building 
 
 - **GitHub:** [@Ayo-2010](https://github.com/Ayo-2010)
 - **Portfolio:** [View my portfolio](https://ayo-2010.github.io/portfolio-page/)
-- **LinkedIn:** [Connect with me](https://www.linkedin.com/)
+- **LinkedIn:** [Connect with me](https://www.linkedin.com/in/dr-stone)
 
 ---
 
