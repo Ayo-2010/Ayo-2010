@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 210" width="1200" height="210" role="img" aria-label="CI pipeline: commit → build → test → a11y → review → deploy → live">
+<defs><style>text{font:400 14px ui-monospace,'SFMono-Regular',Menlo,Consolas,'Liberation Mono',monospace}.st{fill:#6b7570} .on{fill:#f1f4ec} .cmd{fill:#c9d0c8} .p{fill:#d2fb50} .run{fill:#98a09a} .ok{fill:#d2fb50}@keyframes prog{0%{transform:scaleX(0)}6%{transform:scaleX(0)}76%{transform:scaleX(1)}96%{transform:scaleX(1)}100%{transform:scaleX(0)}}@keyframes d0{0%{opacity:0}15.90%{opacity:0}16.00%{opacity:1}96.00%{opacity:1}100%{opacity:0}}@keyframes a0{0%{opacity:0}0.00%{opacity:0}0.20%{opacity:1}15.90%{opacity:1}16.00%{opacity:0}100%{opacity:0}}@keyframes d1{0%{opacity:0}25.90%{opacity:0}26.00%{opacity:1}96.00%{opacity:1}100%{opacity:0}}@keyframes a1{0%{opacity:0}16.00%{opacity:0}16.20%{opacity:1}25.90%{opacity:1}26.00%{opacity:0}100%{opacity:0}}@keyframes d2{0%{opacity:0}35.90%{opacity:0}36.00%{opacity:1}96.00%{opacity:1}100%{opacity:0}}@keyframes a2{0%{opacity:0}26.00%{opacity:0}26.20%{opacity:1}35.90%{opacity:1}36.00%{opacity:0}100%{opacity:0}}@keyframes d3{0%{opacity:0}45.90%{opacity:0}46.00%{opacity:1}96.00%{opacity:1}100%{opacity:0}}@keyframes a3{0%{opacity:0}36.00%{opacity:0}36.20%{opacity:1}45.90%{opacity:1}46.00%{opacity:0}100%{opacity:0}}@keyframes d4{0%{opacity:0}55.90%{opacity:0}56.00%{opacity:1}96.00%{opacity:1}100%{opacity:0}}@keyframes a4{0%{opacity:0}46.00%{opacity:0}46.20%{opacity:1}55.90%{opacity:1}56.00%{opacity:0}100%{opacity:0}}@keyframes d5{0%{opacity:0}65.90%{opacity:0}66.00%{opacity:1}96.00%{opacity:1}100%{opacity:0}}@keyframes a5{0%{opacity:0}56.00%{opacity:0}56.20%{opacity:1}65.90%{opacity:1}66.00%{opacity:0}100%{opacity:0}}@keyframes d6{0%{opacity:0}75.90%{opacity:0}76.00%{opacity:1}96.00%{opacity:1}100%{opacity:0}}@keyframes a6{0%{opacity:0}66.00%{opacity:0}66.20%{opacity:1}75.90%{opacity:1}76.00%{opacity:0}100%{opacity:0}}@keyframes run{0%,75.90%{opacity:1}76.00%,100%{opacity:0}}@keyframes ok{0%,75.90%{opacity:0}76.00%,95.90%{opacity:1}96.00%,100%{opacity:0}}@media (prefers-reduced-motion: reduce){.spin,.run{display:none}.done,.ok{opacity:1!important;animation:none!important}.prog{transform:scaleX(1)!important;animation:none!important}}</style></defs>
+<rect x=".5" y=".5" width="1199" height="209" rx="14" fill="#0a0c0a" stroke="#262c2d"/>
+<text x="40" y="46"><tspan class="p">$</tspan><tspan class="cmd"> git push origin main</tspan></text>
+<text x="1160" y="46" text-anchor="end" class="run" style="animation:run 11.0s linear infinite">running…</text>
+<text x="1160" y="46" text-anchor="end" class="ok" style="opacity:0;animation:ok 11.0s linear infinite">✓ deployed — live on vercel</text>
+<path d="M110 118H1090" stroke="#2a3232" stroke-width="2" stroke-dasharray="2 7" stroke-linecap="round"/>
+<rect class="prog" x="110" y="116.5" width="980" height="3" fill="#d2fb50" style="transform-origin:110px 118px;transform:scaleX(0);animation:prog 11.0s linear infinite"/>
+<g transform="translate(110.0 118)">
+  <circle r="13" fill="none" stroke="#343d3c" stroke-width="2"/>
+  <g class="spin" style="opacity:0;animation:a0 11.0s linear infinite"><circle r="13" fill="none" stroke="#d2fb50" stroke-width="2" stroke-dasharray="20 62"><animateTransform attributeName="transform" type="rotate" from="0" to="360" dur=".8s" repeatCount="indefinite"/></circle></g>
+  <g class="done" style="opacity:0;animation:d0 11.0s linear infinite"><circle r="13" fill="#d2fb50"/><path d="M-5.5 0.5l3.8 3.8 7.4-7.6" fill="none" stroke="#0a0c0a" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <text y="42" text-anchor="middle" class="st">commit</text>
+  <text y="42" text-anchor="middle" class="st on done" style="opacity:0;animation:d0 11.0s linear infinite">commit</text>
+</g><g transform="translate(273.3 118)">
+  <circle r="13" fill="none" stroke="#343d3c" stroke-width="2"/>
+  <g class="spin" style="opacity:0;animation:a1 11.0s linear infinite"><circle r="13" fill="none" stroke="#d2fb50" stroke-width="2" stroke-dasharray="20 62"><animateTransform attributeName="transform" type="rotate" from="0" to="360" dur=".8s" repeatCount="indefinite"/></circle></g>
+  <g class="done" style="opacity:0;animation:d1 11.0s linear infinite"><circle r="13" fill="#d2fb50"/><path d="M-5.5 0.5l3.8 3.8 7.4-7.6" fill="none" stroke="#0a0c0a" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <text y="42" text-anchor="middle" class="st">build</text>
+  <text y="42" text-anchor="middle" class="st on done" style="opacity:0;animation:d1 11.0s linear infinite">build</text>
+</g><g transform="translate(436.7 118)">
+  <circle r="13" fill="none" stroke="#343d3c" stroke-width="2"/>
+  <g class="spin" style="opacity:0;animation:a2 11.0s linear infinite"><circle r="13" fill="none" stroke="#d2fb50" stroke-width="2" stroke-dasharray="20 62"><animateTransform attributeName="transform" type="rotate" from="0" to="360" dur=".8s" repeatCount="indefinite"/></circle></g>
+  <g class="done" style="opacity:0;animation:d2 11.0s linear infinite"><circle r="13" fill="#d2fb50"/><path d="M-5.5 0.5l3.8 3.8 7.4-7.6" fill="none" stroke="#0a0c0a" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <text y="42" text-anchor="middle" class="st">test</text>
+  <text y="42" text-anchor="middle" class="st on done" style="opacity:0;animation:d2 11.0s linear infinite">test</text>
+</g><g transform="translate(600.0 118)">
+  <circle r="13" fill="none" stroke="#343d3c" stroke-width="2"/>
+  <g class="spin" style="opacity:0;animation:a3 11.0s linear infinite"><circle r="13" fill="none" stroke="#d2fb50" stroke-width="2" stroke-dasharray="20 62"><animateTransform attributeName="transform" type="rotate" from="0" to="360" dur=".8s" repeatCount="indefinite"/></circle></g>
+  <g class="done" style="opacity:0;animation:d3 11.0s linear infinite"><circle r="13" fill="#d2fb50"/><path d="M-5.5 0.5l3.8 3.8 7.4-7.6" fill="none" stroke="#0a0c0a" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <text y="42" text-anchor="middle" class="st">a11y</text>
+  <text y="42" text-anchor="middle" class="st on done" style="opacity:0;animation:d3 11.0s linear infinite">a11y</text>
+</g><g transform="translate(763.3 118)">
+  <circle r="13" fill="none" stroke="#343d3c" stroke-width="2"/>
+  <g class="spin" style="opacity:0;animation:a4 11.0s linear infinite"><circle r="13" fill="none" stroke="#d2fb50" stroke-width="2" stroke-dasharray="20 62"><animateTransform attributeName="transform" type="rotate" from="0" to="360" dur=".8s" repeatCount="indefinite"/></circle></g>
+  <g class="done" style="opacity:0;animation:d4 11.0s linear infinite"><circle r="13" fill="#d2fb50"/><path d="M-5.5 0.5l3.8 3.8 7.4-7.6" fill="none" stroke="#0a0c0a" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <text y="42" text-anchor="middle" class="st">review</text>
+  <text y="42" text-anchor="middle" class="st on done" style="opacity:0;animation:d4 11.0s linear infinite">review</text>
+</g><g transform="translate(926.7 118)">
+  <circle r="13" fill="none" stroke="#343d3c" stroke-width="2"/>
+  <g class="spin" style="opacity:0;animation:a5 11.0s linear infinite"><circle r="13" fill="none" stroke="#d2fb50" stroke-width="2" stroke-dasharray="20 62"><animateTransform attributeName="transform" type="rotate" from="0" to="360" dur=".8s" repeatCount="indefinite"/></circle></g>
+  <g class="done" style="opacity:0;animation:d5 11.0s linear infinite"><circle r="13" fill="#d2fb50"/><path d="M-5.5 0.5l3.8 3.8 7.4-7.6" fill="none" stroke="#0a0c0a" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <text y="42" text-anchor="middle" class="st">deploy</text>
+  <text y="42" text-anchor="middle" class="st on done" style="opacity:0;animation:d5 11.0s linear infinite">deploy</text>
+</g><g transform="translate(1090.0 118)">
+  <circle r="13" fill="none" stroke="#343d3c" stroke-width="2"/>
+  <g class="spin" style="opacity:0;animation:a6 11.0s linear infinite"><circle r="13" fill="none" stroke="#d2fb50" stroke-width="2" stroke-dasharray="20 62"><animateTransform attributeName="transform" type="rotate" from="0" to="360" dur=".8s" repeatCount="indefinite"/></circle></g>
+  <g class="done" style="opacity:0;animation:d6 11.0s linear infinite"><circle r="13" fill="#d2fb50"/><path d="M-5.5 0.5l3.8 3.8 7.4-7.6" fill="none" stroke="#0a0c0a" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <text y="42" text-anchor="middle" class="st">live</text>
+  <text y="42" text-anchor="middle" class="st on done" style="opacity:0;animation:d6 11.0s linear infinite">live</text>
+</g>
+</svg>

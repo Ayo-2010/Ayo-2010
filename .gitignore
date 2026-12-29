@@ -1,0 +1,5 @@
+# local previews and generated cards
+.cache/
+dist/
+__pycache__/
+*.pyc

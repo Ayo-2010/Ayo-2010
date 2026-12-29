@@ -1,121 +1,145 @@
-# Hi, I'm Abdullah 👋
+<img src="./assets/hero-blocks.svg" alt="Abdullah Abdulwahab — Frontend Developer. Frontend Developer at Crinsol, Mechatronics Engineering at FUTMinna." width="100%" />
 
-### Frontend Engineer | Vue.js, Nuxt, React & TypeScript | Full-Stack Development
+<p>
+  <a href="https://portfolio-next-alpha-tawny.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-d2fb50?style=for-the-badge&logo=vercel&logoColor=0b0d0e" alt="Portfolio" /></a>
+  <a href="https://github.com/Ayo-2010"><img src="https://img.shields.io/badge/GitHub-0a0a0a?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+  <a href="https://www.linkedin.com/in/dr-stone"><img src="https://img.shields.io/badge/LinkedIn-0a0a0a?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:ayoabdullah13@gmail.com"><img src="https://img.shields.io/badge/Email-0a0a0a?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+</p>
 
-I build modern, responsive web applications that solve practical problems.
+<p>
+  <img src="https://komarev.com/ghpvc/?username=Ayo-2010&label=PROFILE%20VIEWS&color=65a30d&style=flat-square" alt="Profile views" />
+</p>
 
-My primary focus is frontend engineering: creating accessible interfaces, reusable components, and reliable user experiences with **Vue, Nuxt, React, and TypeScript**. I also work across the application stack, integrating APIs, authentication, databases, and backend functionality to build complete products.
+<p align="center">
+  <img src="./assets/terminal.svg" alt="$ whoami → Abdullah Abdulwahab, frontend developer. Frontend Developer at Crinsol, 100L Mechatronics Engineering at FUTMinna, six years building accessible interfaces with Vue, Nuxt, React and TypeScript." width="100%" />
+</p>
 
-I enjoy turning complex requirements into interfaces that are clear, useful, and easy to maintain.
+<p align="center">
+  <img src="./assets/pipeline.svg" alt="CI pipeline: commit → build → test → a11y → review → deploy → live" width="100%" />
+</p>
 
-- 🌍 Based in Nigeria
-- 💻 Focused on frontend engineering and full-stack application development
-- 🧩 Interested in SaaS platforms, dashboards, educational technology, and business applications
-- 🚀 Always learning, building, and improving
-- 🤝 Open to frontend opportunities and freelance projects
+## About
 
----
+I'm **Abdullah Abdulwahab Ayomide** — a frontend developer from Nigeria who cares about interfaces that feel obvious to use.
+I build accessible, fast UIs with **Vue, Nuxt, React and TypeScript**, wire up the **APIs and data** behind them, and ship through **pipelines** that keep quality in the loop.
 
-## Tech Stack
+- **Experience:** Frontend Developer at **Crinsol** (2026 – present), previously **Al-Khayr Services** (2024 – 2026) and **Yomlinks** (2020 – 2025)
+- **Studying:** 100 level Mechatronics Engineering at **FUTMinna**
+- **Values:** clarity · craft · ownership · continuous improvement
 
-**Frontend**
-- Vue.js
-- Nuxt
-- React
-- Next.js
-- TypeScript
-- JavaScript
-- Tailwind CSS
-- HTML & CSS
+<img src="./assets/divider.svg" width="100%" alt="" />
 
-**Backend & Data**
-- Node.js
-- Express
-- Firebase
-- PostgreSQL
-- Prisma
-- REST APIs
+## Selected work
 
-**Tools & Testing**
-- Git & GitHub
-- Vitest
-- Playwright
-- Vercel
-- Docker
+<table width="100%">
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://medcore-lac.vercel.app">MedCore Hospital</a></h3>
+      <p>A multi-role hospital platform: public site, appointment booking, patient portal and clinician workspaces with role-guarded routes.</p>
+      <code>Patient + clinician portals · role-guarded</code>
+      <p>
+      <img src="https://img.shields.io/badge/Nuxt-00DC82?style=flat-square&logo=nuxt&logoColor=0b0d0e" alt="Nuxt" />
+      <img src="https://img.shields.io/badge/Vue-4FC08D?style=flat-square&logo=vuedotjs&logoColor=0b0d0e" alt="Vue" />
+      <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
+      <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
+      <img src="https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white" alt="Prisma" />
+      <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" />
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://codeingot.vercel.app">codeIngot</a></h3>
+      <p>A learn-by-building platform with guided lessons, challenge tests, five capstone projects and an in-browser code editor.</p>
+      <code>5 capstone projects · in-browser editor</code>
+      <p>
+      <img src="https://img.shields.io/badge/Nuxt-00DC82?style=flat-square&logo=nuxt&logoColor=0b0d0e" alt="Nuxt" />
+      <img src="https://img.shields.io/badge/Vue-4FC08D?style=flat-square&logo=vuedotjs&logoColor=0b0d0e" alt="Vue" />
+      <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
+      <img src="https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=0b0d0e" alt="Firebase" />
+      <img src="https://img.shields.io/badge/Vitest-6E9F18?style=flat-square&logo=vitest&logoColor=white" alt="Vitest" />
+      <img src="https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white" alt="Playwright" />
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://sungrid-gamma.vercel.app">SunGrid Energy</a></h3>
+      <p>A solar company site with a product catalogue, an interactive sizing calculator and a load-first quote flow for Nigerian homes and businesses.</p>
+      <code>Product catalogue · interactive sizing calculator</code>
+      <p>
+      <img src="https://img.shields.io/badge/Nuxt-00DC82?style=flat-square&logo=nuxt&logoColor=0b0d0e" alt="Nuxt" />
+      <img src="https://img.shields.io/badge/Vue-4FC08D?style=flat-square&logo=vuedotjs&logoColor=0b0d0e" alt="Vue" />
+      <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
+      <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" />
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://dealership-omega.vercel.app">Vantage Motors</a></h3>
+      <p>A car dealership site with transparent naira pricing and a WhatsApp-first enquiry flow for every vehicle.</p>
+      <code>Transparent naira pricing · WhatsApp enquiries</code>
+      <p>
+      <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=0b0d0e" alt="JavaScript" />
+      <img src="https://img.shields.io/badge/Vue-4FC08D?style=flat-square&logo=vuedotjs&logoColor=0b0d0e" alt="Vue" />
+      <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
+      </p>
+    </td>
+  </tr>
+</table>
 
----
+More work and case studies at **[portfolio-next-alpha-tawny.vercel.app](https://portfolio-next-alpha-tawny.vercel.app/)** →
 
-## Selected Projects
+<img src="./assets/divider.svg" width="100%" alt="" />
 
-A selection of projects demonstrating my work across frontend engineering, application development, and business-focused solutions.
+## Now
 
-### 🏥 MedCore Hospital
-**Healthcare Management Platform**
+- **Working** as a Frontend Developer at **Crinsol**
+- **Studying** Mechatronics Engineering at **FUTMinna** (100 level)
+- **Writing** notes on design systems, accessibility and frontend craft at [my portfolio](https://portfolio-next-alpha-tawny.vercel.app/)
+- **Sharing** 139 public repositories — 52 with live demos — plus the open-source setup behind this profile
 
-A multi-role hospital platform featuring patient and clinician workspaces, appointment management, authentication, and administrative tools.
+<img src="./assets/divider.svg" width="100%" alt="" />
 
-**Highlights:** Nuxt 4 · TypeScript · PostgreSQL · Prisma · Authentication · REST APIs
+## Stack
 
-[View Repository](https://github.com/Ayo-2010/hospital) · [Live Demo](https://medcore-lac.vercel.app)
+<img src="./assets/stack.svg" width="100%" alt="Tech stack. Frontend: Vue, Nuxt, React, TypeScript, JavaScript. UI and design: Figma, Tailwind CSS, HTML5, CSS3. Backend and data: Node.js, Express, Firebase, Supabase, PostgreSQL. Tools and DevOps: Git, GitHub, Vite, Vercel, Playwright." />
 
-### 💻 codeIngot
-**Interactive Coding and Learning Platform**
+<img src="./assets/divider.svg" width="100%" alt="" />
 
-A learning platform with an in-browser coding workspace, code preview, challenges, quizzes, and learning progress synchronization.
+## By the numbers
 
-**Highlights:** Nuxt 4 · Vue · TypeScript · Firebase · Vitest · Playwright
+<img src="./assets/numbers.svg" width="100%" alt="6+ years shipping · 139 public repositories · 52 live project demos · 3 production roles · 100 level Mechatronics Engineering at FUTMinna" />
 
-[View Repository](https://github.com/Ayo-2010/codeIngot) · [Live Demo](https://codeingot.vercel.app)
+<img src="./assets/divider.svg" width="100%" alt="" />
 
-### ☀️ SunGrid Energy
-**Solar Business Website and Management Platform**
+## Activity
 
-A solar energy platform featuring product catalogues, an interactive sizing calculator, quote requests, and administrative tools for managing business operations.
+<h3 align="center">Most used languages</h3>
 
-**Highlights:** Nuxt 4 · TypeScript · Tailwind CSS · Dashboard Development
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Ayo-2010/Ayo-2010/output/langs.svg" alt="Most used languages across my public repositories" width="85%" />
+</p>
 
-[View Repository](https://github.com/Ayo-2010/SunGrid) · [Live Demo](https://sungrid-gamma.vercel.app)
+<br/>
 
-### 🚗 Vantage Motors
-**Automotive Dealership Website**
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Ayo-2010/Ayo-2010/output/streak.svg" alt="Contribution streak — total contributions, current streak and longest streak" width="85%" />
+</p>
 
-A dealership platform showcasing vehicles with transparent naira pricing and a WhatsApp-focused customer enquiry experience.
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Ayo-2010/Ayo-2010/output/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Ayo-2010/Ayo-2010/output/github-snake.svg" />
+    <img alt="Contribution snake animation eating my contribution graph" src="https://raw.githubusercontent.com/Ayo-2010/Ayo-2010/output/github-snake-dark.svg" />
+  </picture>
+</p>
 
-**Highlights:** Responsive Design · Vehicle Listings · Customer Enquiries
+<p align="center"><sub>Languages, streaks and the snake are rebuilt every day from my public GitHub data.</sub></p>
 
-[View Repository](https://github.com/Ayo-2010/dealership) · [Live Demo](https://dealership-omega.vercel.app)
+<img src="./assets/divider.svg" width="100%" alt="" />
 
-### 🎓 DARS
-**School and Madrasah Website**
+## Let's build something
 
-An institutional website with dedicated school and madrasah experiences, programme information, teacher directories, and enquiry functionality.
+I'm open to **frontend roles**, freelance work and interesting collaborations.
+Reach me at **[ayoabdullah13@gmail.com](mailto:ayoabdullah13@gmail.com)**, or see more of my work at **[portfolio-next-alpha-tawny.vercel.app](https://portfolio-next-alpha-tawny.vercel.app/)**.
 
-**Highlights:** Next.js · React · TypeScript · Responsive Design
-
-[View Repository](https://github.com/Ayo-2010/DARS) · [Live Demo](https://dars-pink-two.vercel.app)
-
----
-
-## What I Can Build
-
-- Responsive websites for businesses and organisations
-- Web applications and administrative dashboards
-- SaaS platforms and multi-role portals
-- Interactive interfaces and reusable component systems
-- API integrations and data-driven applications
-- Educational platforms and management systems
-- E-commerce and business workflow solutions
-
----
-
-## Let's Connect
-
-I'm interested in collaborating with developers, businesses, and teams building useful products.
-
-- **GitHub:** [@Ayo-2010](https://github.com/Ayo-2010)
-- **Portfolio:** [View my portfolio](https://ayo-2010.github.io/portfolio-page/)
-- **LinkedIn:** [Connect with me](https://www.linkedin.com/in/dr-stone)
-
----
-
-*Building useful things, one project at a time.*
+<img src="./assets/footer.svg" width="100%" alt="Thanks for stopping by" />
