@@ -1,59 +1,134 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 520" width="1600" height="520" role="img" aria-label="Terminal introduction. whoami: Abdullah Abdulwahab, frontend developer. Currently Frontend Developer at Crinsol and 100 level Mechatronics Engineering at FUTMinna. Six years building accessible interfaces with Vue, Nuxt, React and TypeScript. Shipped: medcore, codeingot, sungrid, vantage, dars and sosa. Open to frontend roles and freelance work.">
-<defs><style>text{font:400 18px ui-monospace,'SFMono-Regular',Menlo,Consolas,'Liberation Mono',monospace;white-space:pre}
-  .p{fill:#d2fb50} .c{fill:#f1f4ec} .o{fill:#98a09a} .h{fill:#f6f8f3;font-weight:700}
-  .t{fill:#6f7873;font:500 15px ui-monospace,'SFMono-Regular',Menlo,Consolas,'Liberation Mono',monospace}
-  .blink{animation:blink 1s steps(1) infinite}
-  @keyframes type{to{transform:translateX(var(--d))}}
-  @keyframes caret{0%{opacity:1;transform:translateX(0)}99%{opacity:1;transform:translateX(var(--d))}100%{opacity:0}}
-  @keyframes fade{from{opacity:0;transform:translateY(5px)}to{opacity:1;transform:none}}
-  @keyframes show{to{opacity:1}}
-  @keyframes blink{50%{opacity:0}}
-  @media (prefers-reduced-motion: reduce){
-    .cover,.caret{display:none}
-    g[style],text[style]{animation:none!important;opacity:1!important;transform:none!important}
-    .blink{animation:none}
-  }</style></defs>
-<rect x="1" y="2" width="1598" height="516" rx="18" fill="#0a0c0a" stroke="#262c2d" stroke-width="1.5"/>
-<path d="M1 58H1599" stroke="#1c2223" stroke-width="1.5"/>
-<circle cx="36" cy="30" r="8" fill="#d2fb50"/><circle cx="62" cy="30" r="8" fill="#2a3232"/><circle cx="88" cy="30" r="8" fill="#1e2425"/>
-<text x="800" y="36" text-anchor="middle" class="t">abdullah@nigeria: ~</text>
+<svg xmlns="http://w3.org" viewBox="0 0 2000 680" width="2000" height="680" role="img" aria-label="Terminal introduction. whoami: Abdullah Abdulwahab, frontend developer. Currently Frontend Developer at Crinsol and 100 level Mechatronics Engineering at FUTMinna. Six years building accessible interfaces with Vue, Nuxt, React and TypeScript. Shipped: medcore, codeingot, sungrid, vantage, dars and sosa. Open to frontend roles and freelance work.">
+<defs>
+  <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+    <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#141918" stroke-width="1"/>
+  </pattern>
+  <radialGradient id="glow" cx="15%" cy="15%" r="60%">
+    <stop offset="0%" stop-color="#d2fb50" stop-opacity="0.08"/>
+    <stop offset="100%" stop-color="#d2fb50" stop-opacity="0"/>
+  </radialGradient>
+  <style>
+    text { font: 400 22px ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace; white-space: pre; }
+    .p { fill: #d2fb50; font-weight: 700; }
+    .c { fill: #f1f4ec; }
+    .o { fill: #9aa39d; }
+    .h { fill: #f6f8f3; font-weight: 700; }
+    .dir { fill: #d2fb50; font-weight: 700; }
+    .tag { fill: #7f8984; font-size: 18px; }
+    .t { fill: #848e89; font: 600 18px ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace; }
+    .pill { fill: #151c16; stroke: #2c3b28; stroke-width: 1.5; }
+    .pill-txt { fill: #d2fb50; font: 600 16px ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace; }
+    .card { fill: #0d100f; stroke: #1f2625; stroke-width: 1.5; }
+    .blink { animation: blink 1s steps(1) infinite; }
+    @keyframes type { to { transform: translateX(var(--d)); } }
+    @keyframes caret { 0% { opacity: 1; transform: translateX(0); } 99% { opacity: 1; transform: translateX(var(--d)); } 100% { opacity: 0; } }
+    @keyframes fade { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
+    @keyframes show { to { opacity: 1; } }
+    @keyframes blink { 50% { opacity: 0; } }
+    @media (prefers-reduced-motion: reduce) {
+      .cover, .caret { display: none; }
+      g[style], text[style] { animation: none !important; opacity: 1 !important; transform: none !important; }
+      .blink { animation: none; }
+    }
+  </style>
+</defs>
 
-<g style="opacity:0;animation:show 0s 0.60s forwards">
-  <text x="72" y="102" class="p">$</text>
-  <text x="94" y="102" class="c">whoami</text>
-  <rect class="cover" x="92" y="80" width="105" height="30" fill="#0a0c0a" style="animation:type 0.33s steps(6) 0.60s forwards;--d:68px"/>
-  <rect class="caret" x="94" y="83" width="11" height="24" fill="#d2fb50" style="opacity:0;animation:caret 0.68s steps(6) 0.60s;--d:65px"/>
+<!-- Outer Window -->
+<rect x="1.5" y="1.5" width="1997" height="677" rx="22" fill="#080a09" stroke="#28302f" stroke-width="2"/>
+<rect x="1.5" y="1.5" width="1997" height="677" rx="22" fill="url(#grid)"/>
+<rect x="1.5" y="1.5" width="1997" height="677" rx="22" fill="url(#glow)"/>
+
+<!-- Top Window Bar -->
+<path d="M1.5 72H1998.5" stroke="#1d2423" stroke-width="2"/>
+<circle cx="44" cy="36" r="9.5" fill="#d2fb50"/>
+<circle cx="76" cy="36" r="9.5" fill="#2a3232"/>
+<circle cx="108" cy="36" r="9.5" fill="#1e2425"/>
+<text x="1000" y="43" text-anchor="middle" class="t">abdullah@nigeria: ~/portfolio — zsh</text>
+
+<!-- Status Pill Top Right -->
+<rect x="1715" y="18" width="245" height="36" rx="18" class="pill"/>
+<circle cx="1738" cy="36" r="5" fill="#d2fb50"/>
+<text x="1754" y="42" class="pill-txt">AVAILABLE FOR WORK</text>
+
+<!-- Left Column: Interactive Terminal Session -->
+<g style="opacity:0;animation:show 0s 0.45s forwards">
+  <text x="72" y="135" class="p">❯</text>
+  <text x="102" y="135" class="c">whoami</text>
+  <rect class="cover" x="100" y="108" width="120" height="36" fill="#080a09" style="animation:type 0.30s steps(6) 0.45s forwards;--d:84px"/>
+  <rect class="caret" x="102" y="112" width="13" height="28" fill="#d2fb50" style="opacity:0;animation:caret 0.60s steps(6) 0.45s;--d:80px"/>
 </g>
-<text x="72" y="140" class="o" style="opacity:0;animation:fade .45s 1.30s forwards">Abdullah Abdulwahab — frontend developer</text>
+<text x="72" y="182" class="h" style="opacity:0;animation:fade .40s 1.05s forwards">Abdullah Abdulwahab — Frontend Developer</text>
 
-<g style="opacity:0;animation:show 0s 1.58s forwards">
-  <text x="72" y="180" class="p">$</text>
-  <text x="94" y="180" class="c">cat now.txt</text>
-  <rect class="cover" x="92" y="158" width="160" height="30" fill="#0a0c0a" style="animation:type 0.60s steps(11) 1.58s forwards;--d:122px"/>
-  <rect class="caret" x="94" y="161" width="11" height="24" fill="#d2fb50" style="opacity:0;animation:caret 0.95s steps(11) 1.58s;--d:119px"/>
+<g style="opacity:0;animation:show 0s 1.35s forwards">
+  <text x="72" y="245" class="p">❯</text>
+  <text x="102" y="245" class="c">cat now.txt</text>
+  <rect class="cover" x="100" y="218" width="185" height="36" fill="#080a09" style="animation:type 0.50s steps(11) 1.35s forwards;--d:150px"/>
+  <rect class="caret" x="102" y="222" width="13" height="28" fill="#d2fb50" style="opacity:0;animation:caret 0.80s steps(11) 1.35s;--d:146px"/>
 </g>
-<text x="72" y="218" class="o" style="opacity:0;animation:fade .45s 2.53s forwards">Frontend Developer @ Crinsol  ·  100L Mechatronics Engineering @ FUTMinna</text>
-<text x="72" y="250" class="o" style="opacity:0;animation:fade .45s 2.81s forwards">Six years building accessible interfaces with Vue, Nuxt, React &amp; TypeScript</text>
+<text x="72" y="292" class="o" style="opacity:0;animation:fade .40s 2.15s forwards">Frontend Developer @ Crinsol</text>
+<text x="72" y="328" class="o" style="opacity:0;animation:fade .40s 2.35s forwards">100L Mechatronics Engineering @ FUTMinna</text>
+<text x="72" y="376" class="o" style="opacity:0;animation:fade .40s 2.55s forwards">6 yrs building accessible web interfaces</text>
+<text x="72" y="412" class="o" style="opacity:0;animation:fade .40s 2.75s forwards">Stack: Vue · Nuxt · React · TypeScript</text>
 
-<g style="opacity:0;animation:show 0s 3.09s forwards">
-  <text x="72" y="290" class="p">$</text>
-  <text x="94" y="290" class="c">ls ~/shipped --sort=impact</text>
-  <rect class="cover" x="92" y="268" width="325" height="30" fill="#0a0c0a" style="animation:type 1.43s steps(26) 3.09s forwards;--d:285px"/>
-  <rect class="caret" x="94" y="271" width="11" height="24" fill="#d2fb50" style="opacity:0;animation:caret 1.78s steps(26) 3.09s;--d:282px"/>
+<g style="opacity:0;animation:show 0s 3.05s forwards">
+  <text x="72" y="485" class="p">❯</text>
+  <text x="102" y="485" class="c">echo $STATUS</text>
+  <rect class="cover" x="100" y="458" width="200" height="36" fill="#080a09" style="animation:type 0.55s steps(12) 3.05s forwards;--d:164px"/>
+  <rect class="caret" x="102" y="462" width="13" height="28" fill="#d2fb50" style="opacity:0;animation:caret 0.85s steps(12) 3.05s;--d:160px"/>
 </g>
-<text x="72" y="328" class="o" style="opacity:0;animation:fade .45s 4.88s forwards">medcore/    hospital roles &amp; booking  codeingot/  guided lessons + editor   sungrid/    solar sizing + catalogue</text>
-<text x="72" y="360" class="o" style="opacity:0;animation:fade .45s 5.16s forwards">vantage/    naira car pricing         dars/       school + madrasah site    sosa/       alumni platform</text>
+<text x="72" y="532" class="h" style="opacity:0;animation:fade .40s 3.90s forwards">Open to frontend roles &amp; freelance work.</text>
+<text x="72" y="568" class="o" style="opacity:0;animation:fade .40s 4.10s forwards">Let's build something fast and accessible.</text>
 
-<g style="opacity:0;animation:show 0s 5.44s forwards">
-  <text x="72" y="408" class="p">$</text>
-  <text x="94" y="408" class="c">echo $STATUS</text>
-  <rect class="cover" x="92" y="386" width="170" height="30" fill="#0a0c0a" style="animation:type 0.66s steps(12) 5.44s forwards;--d:132px"/>
-  <rect class="caret" x="94" y="389" width="11" height="24" fill="#d2fb50" style="opacity:0;animation:caret 1.01s steps(12) 5.44s;--d:130px"/>
+<g style="opacity:0;animation:show 0s 4.40s forwards">
+  <text x="72" y="625" class="p">❯</text>
+  <rect x="102" y="602" width="13" height="28" fill="#d2fb50" class="blink"/>
 </g>
-<text x="72" y="446" class="h" style="opacity:0;animation:fade .45s 6.45s forwards">Open to frontend roles &amp; freelance work. Let's build something.</text>
 
-<g style="opacity:0;animation:show 0s 6.73s forwards">
-  <text x="72" y="486" class="p">$</text>
-  <rect x="94" y="466" width="11" height="24" fill="#d2fb50" class="blink"/>
+<!-- Center Vertical Divider -->
+<path d="M980 105V640" stroke="#1d2423" stroke-width="2" stroke-dasharray="6 6"/>
+
+<!-- Right Column: Shipped Projects Panel -->
+<g style="opacity:0;animation:show 0s 3.20s forwards">
+  <text x="1030" y="135" class="p">❯</text>
+  <text x="1060" y="135" class="c">ls ~/shipped --sort=impact</text>
+  <rect class="cover" x="1058" y="108" width="390" height="36" fill="#080a09" style="animation:type 1.15s steps(26) 3.20s forwards;--d:350px"/>
+  <rect class="caret" x="1060" y="112" width="13" height="28" fill="#d2fb50" style="opacity:0;animation:caret 1.45s steps(26) 3.20s;--d:346px"/>
+</g>
+
+<!-- 2x3 Project Cards -->
+<g style="opacity:0;animation:fade .45s 4.65s forwards">
+  <rect x="1030" y="170" width="435" height="135" rx="14" class="card"/>
+  <text x="1056" y="215" class="dir">medcore/</text>
+  <text x="1056" y="252" class="o">Hospital roles &amp; booking</text>
+  <text x="1056" y="282" class="tag">Healthcare · Access Control</text>
+
+  <rect x="1495" y="170" width="435" height="135" rx="14" class="card"/>
+  <text x="1521" y="215" class="dir">codeingot/</text>
+  <text x="1521" y="252" class="o">Guided lessons + editor</text>
+  <text x="1521" y="282" class="tag">EdTech · Interactive IDE</text>
+</g>
+
+<g style="opacity:0;animation:fade .45s 4.90s forwards">
+  <rect x="1030" y="330" width="435" height="135" rx="14" class="card"/>
+  <text x="1056" y="375" class="dir">sungrid/</text>
+  <text x="1056" y="412" class="o">Solar sizing + catalogue</text>
+  <text x="1056" y="442" class="tag">Clean Energy · Calculator</text>
+
+  <rect x="1495" y="330" width="435" height="135" rx="14" class="card"/>
+  <text x="1521" y="375" class="dir">vantage/</text>
+  <text x="1521" y="412" class="o">Naira car pricing</text>
+  <text x="1521" y="442" class="tag">Automotive · Valuation</text>
+</g>
+
+<g style="opacity:0;animation:fade .45s 5.15s forwards">
+  <rect x="1030" y="490" width="435" height="135" rx="14" class="card"/>
+  <text x="1056" y="535" class="dir">dars/</text>
+  <text x="1056" y="572" class="o">School + madrasah site</text>
+  <text x="1056" y="602" class="tag">Education · Web Platform</text>
+
+  <rect x="1495" y="490" width="435" height="135" rx="14" class="card"/>
+  <text x="1521" y="535" class="dir">sosa/</text>
+  <text x="1521" y="572" class="o">Alumni platform</text>
+  <text x="1521" y="602" class="tag">Community · Network</text>
 </g>
 </svg>
