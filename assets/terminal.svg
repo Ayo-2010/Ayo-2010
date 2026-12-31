@@ -33,24 +33,20 @@
   </style>
 </defs>
 
-<!-- Outer Window -->
 <rect x="1.5" y="1.5" width="1997" height="677" rx="22" fill="#080a09" stroke="#28302f" stroke-width="2"/>
 <rect x="1.5" y="1.5" width="1997" height="677" rx="22" fill="url(#grid)"/>
 <rect x="1.5" y="1.5" width="1997" height="677" rx="22" fill="url(#glow)"/>
 
-<!-- Top Window Bar -->
 <path d="M1.5 72H1998.5" stroke="#1d2423" stroke-width="2"/>
 <circle cx="44" cy="36" r="9.5" fill="#d2fb50"/>
 <circle cx="76" cy="36" r="9.5" fill="#2a3232"/>
 <circle cx="108" cy="36" r="9.5" fill="#1e2425"/>
 <text x="1000" y="43" text-anchor="middle" class="t">abdullah@nigeria: ~/portfolio — zsh</text>
 
-<!-- Status Pill Top Right -->
 <rect x="1715" y="18" width="245" height="36" rx="18" class="pill"/>
 <circle cx="1738" cy="36" r="5" fill="#d2fb50"/>
 <text x="1754" y="42" class="pill-txt">AVAILABLE FOR WORK</text>
 
-<!-- Left Column: Interactive Terminal Session -->
 <g style="opacity:0;animation:show 0s 0.45s forwards">
   <text x="72" y="135" class="p">❯</text>
   <text x="102" y="135" class="c">whoami</text>
@@ -84,10 +80,8 @@
   <rect x="102" y="602" width="13" height="28" fill="#d2fb50" class="blink"/>
 </g>
 
-<!-- Center Vertical Divider -->
 <path d="M980 105V640" stroke="#1d2423" stroke-width="2" stroke-dasharray="6 6"/>
 
-<!-- Right Column: Shipped Projects Panel -->
 <g style="opacity:0;animation:show 0s 3.20s forwards">
   <text x="1030" y="135" class="p">❯</text>
   <text x="1060" y="135" class="c">ls ~/shipped --sort=impact</text>
@@ -95,7 +89,6 @@
   <rect class="caret" x="1060" y="112" width="13" height="28" fill="#d2fb50" style="opacity:0;animation:caret 1.45s steps(26) 3.20s;--d:346px"/>
 </g>
 
-<!-- 2x3 Project Cards -->
 <g style="opacity:0;animation:fade .45s 4.65s forwards">
   <rect x="1030" y="170" width="435" height="135" rx="14" class="card"/>
   <text x="1056" y="215" class="dir">medcore/</text>
