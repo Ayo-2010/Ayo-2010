@@ -1,4 +1,4 @@
-<svg xmlns="http://w3.org" viewBox="0 0 2000 680" width="2000" height="680" role="img" aria-label="Terminal introduction. whoami: Abdullah Abdulwahab, frontend developer. Currently Frontend Developer at Crinsol and 100 level Mechatronics Engineering at FUTMinna. Six years building accessible interfaces with Vue, Nuxt, React and TypeScript. Shipped: medcore, codeingot, sungrid, vantage, dars and sosa. Open to frontend roles and freelance work.">
+<svg xmlns="http://w3.org/2000/svg" viewBox="0 0 2000 680" width="2000" height="680" role="img" aria-label="Terminal introduction. whoami: Abdullah Abdulwahab, frontend developer. Currently Frontend Developer at Crinsol and 100 level Mechatronics Engineering at FUTMinna. Six years building accessible interfaces with Vue, Nuxt, React and TypeScript. Shipped: medcore, codeingot, sungrid, vantage, dars and sosa. Open to frontend roles and freelance work.">
 <defs>
   <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
     <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#141918" stroke-width="1"/>
