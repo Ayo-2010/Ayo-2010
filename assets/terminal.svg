@@ -9,25 +9,30 @@
       <feDropShadow dx="0" dy="10" stdDeviation="12" flood-color="#000000" flood-opacity="0.45"/>
     </filter>
 
-    <!-- Clip paths for clean, box-free typing reveal -->
+    <!-- Native SVG Clip Paths for GitHub-safe typing animation -->
     <clipPath id="clip1">
-      <rect x="92" y="100" width="0" height="40" style="animation:reveal 0.35s steps(6) 0.5s forwards;--w:95px"/>
+      <rect x="94" y="102" width="0" height="36">
+        <animate attributeName="width" from="0" to="95" begin="0.5s" dur="0.35s" calcMode="discrete" fill="freeze"/>
+      </rect>
     </clipPath>
     <clipPath id="clip2">
-      <rect x="92" y="205" width="0" height="40" style="animation:reveal 0.6s steps(11) 1.5s forwards;--w:165px"/>
+      <rect x="94" y="207" width="0" height="36">
+        <animate attributeName="width" from="0" to="165" begin="1.5s" dur="0.6s" fill="freeze"/>
+      </rect>
     </clipPath>
     <clipPath id="clip3">
-      <rect x="92" y="348" width="0" height="40" style="animation:reveal 1.35s steps(26) 3.05s forwards;--w:375px"/>
+      <rect x="94" y="350" width="0" height="36">
+        <animate attributeName="width" from="0" to="375" begin="3.05s" dur="1.35s" fill="freeze"/>
+      </rect>
     </clipPath>
     <clipPath id="clip4">
-      <rect x="92" y="532" width="0" height="40" style="animation:reveal 0.65s steps(12) 5.55s forwards;--w:180px"/>
+      <rect x="94" y="534" width="0" height="36">
+        <animate attributeName="width" from="0" to="180" begin="5.55s" dur="0.65s" fill="freeze"/>
+      </rect>
     </clipPath>
 
     <style>
-      text {
-        font: 400 23px ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace;
-        white-space: pre;
-      }
+      text { font: 400 23px ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace; white-space: pre; }
       .p { fill: #d2fb50; font-weight: 700; }
       .c { fill: #f4f7f2; font-weight: 600; }
       .o { fill: #a4b0aa; }
@@ -38,22 +43,39 @@
       .t { fill: #84918b; font: 500 18px ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace; }
       .blink { animation: blink 1s steps(1) infinite; }
 
-      @keyframes reveal { to { width: var(--w); } }
-      @keyframes caret {
+      @keyframes caret1 {
         0% { opacity: 1; transform: translateX(0); }
-        99% { opacity: 1; transform: translateX(var(--d)); }
+        99% { opacity: 1; transform: translateX(86px); }
+        100% { opacity: 0; }
+      }
+      @keyframes caret2 {
+        0% { opacity: 1; transform: translateX(0); }
+        99% { opacity: 1; transform: translateX(156px); }
+        100% { opacity: 0; }
+      }
+      @keyframes caret3 {
+        0% { opacity: 1; transform: translateX(0); }
+        99% { opacity: 1; transform: translateX(366px); }
+        100% { opacity: 0; }
+      }
+      @keyframes caret4 {
+        0% { opacity: 1; transform: translateX(0); }
+        99% { opacity: 1; transform: translateX(171px); }
         100% { opacity: 0; }
       }
       @keyframes fade {
         from { opacity: 0; transform: translateY(6px); }
         to { opacity: 1; transform: none; }
       }
-      @keyframes show { to { opacity: 1; } }
-      @keyframes blink { 50% { opacity: 0; } }
+      @keyframes show {
+        to { opacity: 1; }
+      }
+      @keyframes blink {
+        50% { opacity: 0; }
+      }
 
       @media (prefers-reduced-motion: reduce) {
         .caret { display: none; }
-        clipPath rect { width: 1000px !important; animation: none !important; }
         g[style], text[style] { animation: none !important; opacity: 1 !important; transform: none !important; }
         .blink { animation: none; }
       }
@@ -82,7 +104,7 @@
   <g style="opacity:0;animation:show 0s 0.5s forwards">
     <text x="64" y="130" class="p">❯</text>
     <text x="94" y="130" class="c" clip-path="url(#clip1)">whoami</text>
-    <rect class="caret" x="94" y="106" width="13" height="28" fill="#d2fb50" style="opacity:0;animation:caret 0.7s steps(6) 0.5s;--d:86px"/>
+    <rect class="caret" x="94" y="106" width="13" height="28" fill="#d2fb50" style="opacity:0;animation:caret1 0.7s steps(6) 0.5s forwards"/>
   </g>
   <text x="94" y="175" class="o" style="opacity:0;animation:fade .45s 1.2s forwards">
     <tspan class="h">Abdullah Abdulwahab</tspan> — Frontend Developer
@@ -92,10 +114,10 @@
   <g style="opacity:0;animation:show 0s 1.5s forwards">
     <text x="64" y="235" class="p">❯</text>
     <text x="94" y="235" class="c" clip-path="url(#clip2)">cat now.txt</text>
-    <rect class="caret" x="94" y="211" width="13" height="28" fill="#d2fb50" style="opacity:0;animation:caret 0.95s steps(11) 1.5s;--d:156px"/>
+    <rect class="caret" x="94" y="211" width="13" height="28" fill="#d2fb50" style="opacity:0;animation:caret2 0.95s steps(11) 1.5s forwards"/>
   </g>
   <text x="94" y="280" class="o" style="opacity:0;animation:fade .45s 2.45s forwards">
-    Frontend Developer @ <tspan class="acc">Crinsol</tspan>  ·  100L Mechatronics Engineering @ <tspan class="acc">FUTMinna</tspan>
+    Frontend Developer @ <tspan class="acc">Crinsol</tspan> · 100L Mechatronics Engineering @ <tspan class="acc">FUTMinna</tspan>
   </text>
   <text x="94" y="318" class="o" style="opacity:0;animation:fade .45s 2.75s forwards">
     Six years building accessible interfaces with <tspan class="acc">Vue</tspan>, <tspan class="acc">Nuxt</tspan>, <tspan class="acc">React</tspan> &amp; <tspan class="acc">TypeScript</tspan>
@@ -105,24 +127,22 @@
   <g style="opacity:0;animation:show 0s 3.05s forwards">
     <text x="64" y="378" class="p">❯</text>
     <text x="94" y="378" class="c" clip-path="url(#clip3)">ls ~/shipped --sort=impact</text>
-    <rect class="caret" x="94" y="354" width="13" height="28" fill="#d2fb50" style="opacity:0;animation:caret 1.7s steps(26) 3.05s;--d:366px"/>
+    <rect class="caret" x="94" y="354" width="13" height="28" fill="#d2fb50" style="opacity:0;animation:caret3 1.7s steps(26) 3.05s forwards"/>
   </g>
 
-  <!-- Project Grid (2 columns x 3 rows) -->
+  <!-- Project Grid -->
   <g style="opacity:0;animation:fade .45s 4.75s forwards">
     <text x="94" y="425" class="dir">medcore/</text>
     <text x="245" y="425" class="o">hospital roles &amp; booking</text>
     <text x="820" y="425" class="dir">vantage/</text>
     <text x="970" y="425" class="o">naira car pricing</text>
   </g>
-
   <g style="opacity:0;animation:fade .45s 5.0s forwards">
     <text x="94" y="463" class="dir">codeingot/</text>
     <text x="245" y="463" class="o">guided lessons + editor</text>
     <text x="820" y="463" class="dir">dars/</text>
     <text x="970" y="463" class="o">school + madrasah site</text>
   </g>
-
   <g style="opacity:0;animation:fade .45s 5.25s forwards">
     <text x="94" y="501" class="dir">sungrid/</text>
     <text x="245" y="501" class="o">solar sizing + catalogue</text>
@@ -134,7 +154,7 @@
   <g style="opacity:0;animation:show 0s 5.55s forwards">
     <text x="64" y="562" class="p">❯</text>
     <text x="94" y="562" class="c" clip-path="url(#clip4)">echo $STATUS</text>
-    <rect class="caret" x="94" y="538" width="13" height="28" fill="#d2fb50" style="opacity:0;animation:caret 1.0s steps(12) 5.55s;--d:171px"/>
+    <rect class="caret" x="94" y="538" width="13" height="28" fill="#d2fb50" style="opacity:0;animation:caret4 1.0s steps(12) 5.55s forwards"/>
   </g>
   <text x="94" y="606" class="h" style="opacity:0;animation:fade .45s 6.55s forwards">
     Open to frontend roles &amp; freelance work. Let's build something.
