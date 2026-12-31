@@ -1,127 +1,136 @@
-<svg xmlns="http://w3.org/2000/svg" viewBox="0 0 2000 680" width="2000" height="680" role="img" aria-label="Terminal introduction. whoami: Abdullah Abdulwahab, frontend developer. Currently Frontend Developer at Crinsol and 100 level Mechatronics Engineering at FUTMinna. Six years building accessible interfaces with Vue, Nuxt, React and TypeScript. Shipped: medcore, codeingot, sungrid, vantage, dars and sosa. Open to frontend roles and freelance work.">
-<defs>
-  <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
-    <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#141918" stroke-width="1"/>
-  </pattern>
-  <radialGradient id="glow" cx="15%" cy="15%" r="60%">
-    <stop offset="0%" stop-color="#d2fb50" stop-opacity="0.08"/>
-    <stop offset="100%" stop-color="#d2fb50" stop-opacity="0"/>
-  </radialGradient>
-  <style>
-    text { font: 400 22px ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace; white-space: pre; }
-    .p { fill: #d2fb50; font-weight: 700; }
-    .c { fill: #f1f4ec; }
-    .o { fill: #9aa39d; }
-    .h { fill: #f6f8f3; font-weight: 700; }
-    .dir { fill: #d2fb50; font-weight: 700; }
-    .tag { fill: #7f8984; font-size: 18px; }
-    .t { fill: #848e89; font: 600 18px ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace; }
-    .pill { fill: #151c16; stroke: #2c3b28; stroke-width: 1.5; }
-    .pill-txt { fill: #d2fb50; font: 600 16px ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace; }
-    .card { fill: #0d100f; stroke: #1f2625; stroke-width: 1.5; }
-    .blink { animation: blink 1s steps(1) infinite; }
-    @keyframes type { to { transform: translateX(var(--d)); } }
-    @keyframes caret { 0% { opacity: 1; transform: translateX(0); } 99% { opacity: 1; transform: translateX(var(--d)); } 100% { opacity: 0; } }
-    @keyframes fade { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
-    @keyframes show { to { opacity: 1; } }
-    @keyframes blink { 50% { opacity: 0; } }
-    @media (prefers-reduced-motion: reduce) {
-      .cover, .caret { display: none; }
-      g[style], text[style] { animation: none !important; opacity: 1 !important; transform: none !important; }
-      .blink { animation: none; }
-    }
-  </style>
-</defs>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 680" width="1600" height="680" role="img" aria-label="Terminal introduction. whoami: Abdullah Abdulwahab, frontend developer. Currently Frontend Developer at Crinsol and 100 level Mechatronics Engineering at FUTMinna. Six years building accessible interfaces with Vue, Nuxt, React and TypeScript. Shipped: medcore, codeingot, sungrid, vantage, dars and sosa. Open to frontend roles and freelance work.">
+  <defs>
+    <!-- Subtle ambient lime glow & window drop shadow -->
+    <radialGradient id="glow" cx="50%" cy="0%" r="75%">
+      <stop offset="0%" stop-color="#d2fb50" stop-opacity="0.09"/>
+      <stop offset="100%" stop-color="#0b0e0d" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="shadow" x="-2%" y="-2%" width="104%" height="106%">
+      <feDropShadow dx="0" dy="10" stdDeviation="12" flood-color="#000000" flood-opacity="0.45"/>
+    </filter>
+    <style>
+      text {
+        font: 400 23px ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace;
+        white-space: pre;
+      }
+      .p { fill: #d2fb50; font-weight: 700; }
+      .c { fill: #f4f7f2; font-weight: 600; }
+      .o { fill: #a4b0aa; }
+      .dir { fill: #d2fb50; font-weight: 600; }
+      .acc { fill: #e3ece7; font-weight: 600; }
+      .h { fill: #ffffff; font-weight: 700; }
+      .badge-txt { fill: #d2fb50; font: 600 18px ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace; }
+      .t { fill: #84918b; font: 500 18px ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace; }
+      .blink { animation: blink 1s steps(1) infinite; }
 
-<rect x="1.5" y="1.5" width="1997" height="677" rx="22" fill="#080a09" stroke="#28302f" stroke-width="2"/>
-<rect x="1.5" y="1.5" width="1997" height="677" rx="22" fill="url(#grid)"/>
-<rect x="1.5" y="1.5" width="1997" height="677" rx="22" fill="url(#glow)"/>
+      @keyframes type { to { transform: translateX(var(--d)); } }
+      @keyframes caret {
+        0% { opacity: 1; transform: translateX(0); }
+        99% { opacity: 1; transform: translateX(var(--d)); }
+        100% { opacity: 0; }
+      }
+      @keyframes fade {
+        from { opacity: 0; transform: translateY(6px); }
+        to { opacity: 1; transform: none; }
+      }
+      @keyframes show { to { opacity: 1; } }
+      @keyframes blink { 50% { opacity: 0; } }
 
-<path d="M1.5 72H1998.5" stroke="#1d2423" stroke-width="2"/>
-<circle cx="44" cy="36" r="9.5" fill="#d2fb50"/>
-<circle cx="76" cy="36" r="9.5" fill="#2a3232"/>
-<circle cx="108" cy="36" r="9.5" fill="#1e2425"/>
-<text x="1000" y="43" text-anchor="middle" class="t">abdullah@nigeria: ~/portfolio — zsh</text>
+      @media (prefers-reduced-motion: reduce) {
+        .cover, .caret { display: none; }
+        g[style], text[style] { animation: none !important; opacity: 1 !important; transform: none !important; }
+        .blink { animation: none; }
+      }
+    </style>
+  </defs>
 
-<rect x="1715" y="18" width="245" height="36" rx="18" class="pill"/>
-<circle cx="1738" cy="36" r="5" fill="#d2fb50"/>
-<text x="1754" y="42" class="pill-txt">AVAILABLE FOR WORK</text>
+  <!-- Terminal Window Frame -->
+  <rect x="8" y="6" width="1584" height="664" rx="20" fill="#0b0e0d" stroke="#28312e" stroke-width="2" filter="url(#shadow)"/>
+  <rect x="8" y="6" width="1584" height="664" rx="20" fill="url(#glow)"/>
 
-<g style="opacity:0;animation:show 0s 0.45s forwards">
-  <text x="72" y="135" class="p">❯</text>
-  <text x="102" y="135" class="c">whoami</text>
-  <rect class="cover" x="100" y="108" width="120" height="36" fill="#080a09" style="animation:type 0.30s steps(6) 0.45s forwards;--d:84px"/>
-  <rect class="caret" x="102" y="112" width="13" height="28" fill="#d2fb50" style="opacity:0;animation:caret 0.60s steps(6) 0.45s;--d:80px"/>
-</g>
-<text x="72" y="182" class="h" style="opacity:0;animation:fade .40s 1.05s forwards">Abdullah Abdulwahab — Frontend Developer</text>
+  <!-- Header Bar -->
+  <path d="M8 74 H1592" stroke="#1e2624" stroke-width="2"/>
+  <circle cx="44" cy="40" r="9" fill="#ff5f56"/>
+  <circle cx="74" cy="40" r="9" fill="#ffbd2e"/>
+  <circle cx="104" cy="40" r="9" fill="#27c93f"/>
+  <text x="800" y="47" text-anchor="middle" class="t">abdullah@nigeria: ~ — zsh</text>
 
-<g style="opacity:0;animation:show 0s 1.35s forwards">
-  <text x="72" y="245" class="p">❯</text>
-  <text x="102" y="245" class="c">cat now.txt</text>
-  <rect class="cover" x="100" y="218" width="185" height="36" fill="#080a09" style="animation:type 0.50s steps(11) 1.35s forwards;--d:150px"/>
-  <rect class="caret" x="102" y="222" width="13" height="28" fill="#d2fb50" style="opacity:0;animation:caret 0.80s steps(11) 1.35s;--d:146px"/>
-</g>
-<text x="72" y="292" class="o" style="opacity:0;animation:fade .40s 2.15s forwards">Frontend Developer @ Crinsol</text>
-<text x="72" y="328" class="o" style="opacity:0;animation:fade .40s 2.35s forwards">100L Mechatronics Engineering @ FUTMinna</text>
-<text x="72" y="376" class="o" style="opacity:0;animation:fade .40s 2.55s forwards">6 yrs building accessible web interfaces</text>
-<text x="72" y="412" class="o" style="opacity:0;animation:fade .40s 2.75s forwards">Stack: Vue · Nuxt · React · TypeScript</text>
+  <!-- Availability Pill in Top Right -->
+  <g transform="translate(1335, 22)">
+    <rect width="225" height="36" rx="18" fill="#172219" stroke="#365239" stroke-width="1.5"/>
+    <circle cx="22" cy="18" r="5" fill="#d2fb50" class="blink"/>
+    <text x="38" y="24" class="badge-txt">AVAILABLE FOR WORK</text>
+  </g>
 
-<g style="opacity:0;animation:show 0s 3.05s forwards">
-  <text x="72" y="485" class="p">❯</text>
-  <text x="102" y="485" class="c">echo $STATUS</text>
-  <rect class="cover" x="100" y="458" width="200" height="36" fill="#080a09" style="animation:type 0.55s steps(12) 3.05s forwards;--d:164px"/>
-  <rect class="caret" x="102" y="462" width="13" height="28" fill="#d2fb50" style="opacity:0;animation:caret 0.85s steps(12) 3.05s;--d:160px"/>
-</g>
-<text x="72" y="532" class="h" style="opacity:0;animation:fade .40s 3.90s forwards">Open to frontend roles &amp; freelance work.</text>
-<text x="72" y="568" class="o" style="opacity:0;animation:fade .40s 4.10s forwards">Let's build something fast and accessible.</text>
+  <!-- Command 1: whoami -->
+  <g style="opacity:0;animation:show 0s 0.5s forwards">
+    <text x="64" y="130" class="p">❯</text>
+    <text x="94" y="130" class="c">whoami</text>
+    <rect class="cover" x="92" y="102" width="110" height="36" fill="#0b0e0d" style="animation:type 0.35s steps(6) 0.5s forwards;--d:90px"/>
+    <rect class="caret" x="94" y="106" width="13" height="28" fill="#d2fb50" style="opacity:0;animation:caret 0.7s steps(6) 0.5s;--d:86px"/>
+  </g>
+  <text x="94" y="175" class="o" style="opacity:0;animation:fade .45s 1.2s forwards">
+    <tspan class="h">Abdullah Abdulwahab</tspan> — Frontend Developer
+  </text>
 
-<g style="opacity:0;animation:show 0s 4.40s forwards">
-  <text x="72" y="625" class="p">❯</text>
-  <rect x="102" y="602" width="13" height="28" fill="#d2fb50" class="blink"/>
-</g>
+  <!-- Command 2: cat now.txt -->
+  <g style="opacity:0;animation:show 0s 1.5s forwards">
+    <text x="64" y="235" class="p">❯</text>
+    <text x="94" y="235" class="c">cat now.txt</text>
+    <rect class="cover" x="92" y="207" width="180" height="36" fill="#0b0e0d" style="animation:type 0.6s steps(11) 1.5s forwards;--d:160px"/>
+    <rect class="caret" x="94" y="211" width="13" height="28" fill="#d2fb50" style="opacity:0;animation:caret 0.95s steps(11) 1.5s;--d:156px"/>
+  </g>
+  <text x="94" y="280" class="o" style="opacity:0;animation:fade .45s 2.45s forwards">
+    Frontend Developer @ <tspan class="acc">Crinsol</tspan>  ·  100L Mechatronics Engineering @ <tspan class="acc">FUTMinna</tspan>
+  </text>
+  <text x="94" y="318" class="o" style="opacity:0;animation:fade .45s 2.75s forwards">
+    Six years building accessible interfaces with <tspan class="acc">Vue</tspan>, <tspan class="acc">Nuxt</tspan>, <tspan class="acc">React</tspan> &amp; <tspan class="acc">TypeScript</tspan>
+  </text>
 
-<path d="M980 105V640" stroke="#1d2423" stroke-width="2" stroke-dasharray="6 6"/>
+  <!-- Command 3: ls ~/shipped -->
+  <g style="opacity:0;animation:show 0s 3.05s forwards">
+    <text x="64" y="378" class="p">❯</text>
+    <text x="94" y="378" class="c">ls ~/shipped --sort=impact</text>
+    <rect class="cover" x="92" y="350" width="390" height="36" fill="#0b0e0d" style="animation:type 1.35s steps(26) 3.05s forwards;--d:370px"/>
+    <rect class="caret" x="94" y="354" width="13" height="28" fill="#d2fb50" style="opacity:0;animation:caret 1.7s steps(26) 3.05s;--d:366px"/>
+  </g>
 
-<g style="opacity:0;animation:show 0s 3.20s forwards">
-  <text x="1030" y="135" class="p">❯</text>
-  <text x="1060" y="135" class="c">ls ~/shipped --sort=impact</text>
-  <rect class="cover" x="1058" y="108" width="390" height="36" fill="#080a09" style="animation:type 1.15s steps(26) 3.20s forwards;--d:350px"/>
-  <rect class="caret" x="1060" y="112" width="13" height="28" fill="#d2fb50" style="opacity:0;animation:caret 1.45s steps(26) 3.20s;--d:346px"/>
-</g>
+  <!-- Project Grid (2 columns x 3 rows for larger font breathing room) -->
+  <g style="opacity:0;animation:fade .45s 4.75s forwards">
+    <text x="94" y="425" class="dir">medcore/</text>
+    <text x="245" y="425" class="o">hospital roles &amp; booking</text>
+    <text x="820" y="425" class="dir">vantage/</text>
+    <text x="970" y="425" class="o">naira car pricing</text>
+  </g>
 
-<g style="opacity:0;animation:fade .45s 4.65s forwards">
-  <rect x="1030" y="170" width="435" height="135" rx="14" class="card"/>
-  <text x="1056" y="215" class="dir">medcore/</text>
-  <text x="1056" y="252" class="o">Hospital roles &amp; booking</text>
-  <text x="1056" y="282" class="tag">Healthcare · Access Control</text>
+  <g style="opacity:0;animation:fade .45s 5.0s forwards">
+    <text x="94" y="463" class="dir">codeingot/</text>
+    <text x="245" y="463" class="o">guided lessons + editor</text>
+    <text x="820" y="463" class="dir">dars/</text>
+    <text x="970" y="463" class="o">school + madrasah site</text>
+  </g>
 
-  <rect x="1495" y="170" width="435" height="135" rx="14" class="card"/>
-  <text x="1521" y="215" class="dir">codeingot/</text>
-  <text x="1521" y="252" class="o">Guided lessons + editor</text>
-  <text x="1521" y="282" class="tag">EdTech · Interactive IDE</text>
-</g>
+  <g style="opacity:0;animation:fade .45s 5.25s forwards">
+    <text x="94" y="501" class="dir">sungrid/</text>
+    <text x="245" y="501" class="o">solar sizing + catalogue</text>
+    <text x="820" y="501" class="dir">sosa/</text>
+    <text x="970" y="501" class="o">alumni platform</text>
+  </g>
 
-<g style="opacity:0;animation:fade .45s 4.90s forwards">
-  <rect x="1030" y="330" width="435" height="135" rx="14" class="card"/>
-  <text x="1056" y="375" class="dir">sungrid/</text>
-  <text x="1056" y="412" class="o">Solar sizing + catalogue</text>
-  <text x="1056" y="442" class="tag">Clean Energy · Calculator</text>
+  <!-- Command 4: echo $STATUS -->
+  <g style="opacity:0;animation:show 0s 5.55s forwards">
+    <text x="64" y="562" class="p">❯</text>
+    <text x="94" y="562" class="c">echo $STATUS</text>
+    <rect class="cover" x="92" y="534" width="195" height="36" fill="#0b0e0d" style="animation:type 0.65s steps(12) 5.55s forwards;--d:175px"/>
+    <rect class="caret" x="94" y="538" width="13" height="28" fill="#d2fb50" style="opacity:0;animation:caret 1.0s steps(12) 5.55s;--d:171px"/>
+  </g>
+  <text x="94" y="606" class="h" style="opacity:0;animation:fade .45s 6.55s forwards">
+    Open to frontend roles &amp; freelance work. Let's build something.
+  </text>
 
-  <rect x="1495" y="330" width="435" height="135" rx="14" class="card"/>
-  <text x="1521" y="375" class="dir">vantage/</text>
-  <text x="1521" y="412" class="o">Naira car pricing</text>
-  <text x="1521" y="442" class="tag">Automotive · Valuation</text>
-</g>
-
-<g style="opacity:0;animation:fade .45s 5.15s forwards">
-  <rect x="1030" y="490" width="435" height="135" rx="14" class="card"/>
-  <text x="1056" y="535" class="dir">dars/</text>
-  <text x="1056" y="572" class="o">School + madrasah site</text>
-  <text x="1056" y="602" class="tag">Education · Web Platform</text>
-
-  <rect x="1495" y="490" width="435" height="135" rx="14" class="card"/>
-  <text x="1521" y="535" class="dir">sosa/</text>
-  <text x="1521" y="572" class="o">Alumni platform</text>
-  <text x="1521" y="602" class="tag">Community · Network</text>
-</g>
+  <!-- Final Idle Prompt -->
+  <g style="opacity:0;animation:show 0s 6.85s forwards">
+    <text x="64" y="646" class="p">❯</text>
+    <rect x="94" y="622" width="13" height="28" fill="#d2fb50" class="blink"/>
+  </g>
 </svg>
