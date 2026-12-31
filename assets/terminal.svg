@@ -1,4 +1,4 @@
-<svg xmlns="http://w3.org" viewBox="0 0 1600 705" width="1600" height="705" role="img" aria-label="Terminal introduction. whoami: Abdullah Abdulwahab, frontend developer. Currently Frontend Developer at Crinsol and 100 level Mechatronics Engineering at FUTMinna. Six years building accessible interfaces with Vue, Nuxt, React and TypeScript. Shipped: medcore, codeingot, sungrid, vantage, dars and sosa. Open to frontend roles and freelance work.">
+<svg xmlns="http://w3.org" viewBox="0 0 1600 680" width="1600" height="680" role="img" aria-label="Terminal introduction. whoami: Abdullah Abdulwahab, frontend developer. Currently Frontend Developer at Crinsol and 100 level Mechatronics Engineering at FUTMinna. Six years building accessible interfaces with Vue, Nuxt, React and TypeScript. Shipped: medcore, codeingot, sungrid, vantage, dars and sosa. Open to frontend roles and freelance work.">
   <defs>
     <!-- Subtle ambient lime glow & window drop shadow -->
     <radialGradient id="glow" cx="50%" cy="0%" r="75%">
@@ -11,16 +11,16 @@
 
     <!-- Clip paths for clean, box-free typing reveal -->
     <clipPath id="clip1">
-      <rect x="92" y="110" width="0" height="40" style="animation:reveal 0.35s steps(6) 0.5s forwards;--w:95px"/>
+      <rect x="92" y="100" width="0" height="40" style="animation:reveal 0.35s steps(6) 0.5s forwards;--w:95px"/>
     </clipPath>
     <clipPath id="clip2">
-      <rect x="92" y="215" width="0" height="40" style="animation:reveal 0.6s steps(11) 1.5s forwards;--w:165px"/>
+      <rect x="92" y="205" width="0" height="40" style="animation:reveal 0.6s steps(11) 1.5s forwards;--w:165px"/>
     </clipPath>
     <clipPath id="clip3">
-      <rect x="92" y="358" width="0" height="40" style="animation:reveal 1.35s steps(26) 3.05s forwards;--w:375px"/>
+      <rect x="92" y="348" width="0" height="40" style="animation:reveal 1.35s steps(26) 3.05s forwards;--w:375px"/>
     </clipPath>
     <clipPath id="clip4">
-      <rect x="92" y="557" width="0" height="40" style="animation:reveal 0.65s steps(12) 5.55s forwards;--w:180px"/>
+      <rect x="92" y="532" width="0" height="40" style="animation:reveal 0.65s steps(12) 5.55s forwards;--w:180px"/>
     </clipPath>
 
     <style>
@@ -31,14 +31,11 @@
       .p { fill: #d2fb50; font-weight: 700; }
       .c { fill: #f4f7f2; font-weight: 600; }
       .o { fill: #a4b0aa; }
-      .dir {
-        fill: #d2fb50;
-        font: 700 26px ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace;
-      }
+      .dir { fill: #d2fb50; font-weight: 600; }
       .acc { fill: #e3ece7; font-weight: 600; }
       .h { fill: #ffffff; font-weight: 700; }
       .badge-txt { fill: #d2fb50; font: 600 18px ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace; }
-      .t { fill: #96a39d; font: 600 22px ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace; }
+      .t { fill: #84918b; font: 500 18px ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace; }
       .blink { animation: blink 1s steps(1) infinite; }
 
       @keyframes reveal { to { width: var(--w); } }
@@ -64,18 +61,18 @@
   </defs>
 
   <!-- Terminal Window Frame -->
-  <rect x="8" y="6" width="1584" height="689" rx="20" fill="#0b0e0d" stroke="#28312e" stroke-width="2" filter="url(#shadow)"/>
-  <rect x="8" y="6" width="1584" height="689" rx="20" fill="url(#glow)"/>
+  <rect x="8" y="6" width="1584" height="664" rx="20" fill="#0b0e0d" stroke="#28312e" stroke-width="2" filter="url(#shadow)"/>
+  <rect x="8" y="6" width="1584" height="664" rx="20" fill="url(#glow)"/>
 
   <!-- Header Bar -->
-  <path d="M8 82 H1592" stroke="#1e2624" stroke-width="2"/>
-  <circle cx="44" cy="44" r="9" fill="#ff5f56"/>
-  <circle cx="74" cy="44" r="9" fill="#ffbd2e"/>
-  <circle cx="104" cy="44" r="9" fill="#27c93f"/>
-  <text x="800" y="52" text-anchor="middle" class="t">~ — zsh</text>
+  <path d="M8 74 H1592" stroke="#1e2624" stroke-width="2"/>
+  <circle cx="44" cy="40" r="9" fill="#ff5f56"/>
+  <circle cx="74" cy="40" r="9" fill="#ffbd2e"/>
+  <circle cx="104" cy="40" r="9" fill="#27c93f"/>
+  <text x="800" y="47" text-anchor="middle" class="t">abdullah@nigeria: ~ — zsh</text>
 
   <!-- Availability Pill in Top Right -->
-  <g transform="translate(1335, 26)">
+  <g transform="translate(1335, 22)">
     <rect width="225" height="36" rx="18" fill="#172219" stroke="#365239" stroke-width="1.5"/>
     <circle cx="22" cy="18" r="5" fill="#d2fb50" class="blink"/>
     <text x="38" y="24" class="badge-txt">AVAILABLE FOR WORK</text>
@@ -83,69 +80,69 @@
 
   <!-- Command 1: whoami -->
   <g style="opacity:0;animation:show 0s 0.5s forwards">
-    <text x="64" y="140" class="p">❯</text>
-    <text x="94" y="140" class="c" clip-path="url(#clip1)">whoami</text>
-    <rect class="caret" x="94" y="116" width="13" height="28" fill="#d2fb50" style="opacity:0;animation:caret 0.7s steps(6) 0.5s;--d:86px"/>
+    <text x="64" y="130" class="p">❯</text>
+    <text x="94" y="130" class="c" clip-path="url(#clip1)">whoami</text>
+    <rect class="caret" x="94" y="106" width="13" height="28" fill="#d2fb50" style="opacity:0;animation:caret 0.7s steps(6) 0.5s;--d:86px"/>
   </g>
-  <text x="94" y="185" class="o" style="opacity:0;animation:fade .45s 1.2s forwards">
+  <text x="94" y="175" class="o" style="opacity:0;animation:fade .45s 1.2s forwards">
     <tspan class="h">Abdullah Abdulwahab</tspan> — Frontend Developer
   </text>
 
   <!-- Command 2: cat now.txt -->
   <g style="opacity:0;animation:show 0s 1.5s forwards">
-    <text x="64" y="245" class="p">❯</text>
-    <text x="94" y="245" class="c" clip-path="url(#clip2)">cat now.txt</text>
-    <rect class="caret" x="94" y="221" width="13" height="28" fill="#d2fb50" style="opacity:0;animation:caret 0.95s steps(11) 1.5s;--d:156px"/>
+    <text x="64" y="235" class="p">❯</text>
+    <text x="94" y="235" class="c" clip-path="url(#clip2)">cat now.txt</text>
+    <rect class="caret" x="94" y="211" width="13" height="28" fill="#d2fb50" style="opacity:0;animation:caret 0.95s steps(11) 1.5s;--d:156px"/>
   </g>
-  <text x="94" y="290" class="o" style="opacity:0;animation:fade .45s 2.45s forwards">
+  <text x="94" y="280" class="o" style="opacity:0;animation:fade .45s 2.45s forwards">
     Frontend Developer @ <tspan class="acc">Crinsol</tspan>  ·  100L Mechatronics Engineering @ <tspan class="acc">FUTMinna</tspan>
   </text>
-  <text x="94" y="328" class="o" style="opacity:0;animation:fade .45s 2.75s forwards">
+  <text x="94" y="318" class="o" style="opacity:0;animation:fade .45s 2.75s forwards">
     Six years building accessible interfaces with <tspan class="acc">Vue</tspan>, <tspan class="acc">Nuxt</tspan>, <tspan class="acc">React</tspan> &amp; <tspan class="acc">TypeScript</tspan>
   </text>
 
   <!-- Command 3: ls ~/shipped -->
   <g style="opacity:0;animation:show 0s 3.05s forwards">
-    <text x="64" y="388" class="p">❯</text>
-    <text x="94" y="388" class="c" clip-path="url(#clip3)">ls ~/shipped --sort=impact</text>
-    <rect class="caret" x="94" y="364" width="13" height="28" fill="#d2fb50" style="opacity:0;animation:caret 1.7s steps(26) 3.05s;--d:366px"/>
+    <text x="64" y="378" class="p">❯</text>
+    <text x="94" y="378" class="c" clip-path="url(#clip3)">ls ~/shipped --sort=impact</text>
+    <rect class="caret" x="94" y="354" width="13" height="28" fill="#d2fb50" style="opacity:0;animation:caret 1.7s steps(26) 3.05s;--d:366px"/>
   </g>
 
-  <!-- Project Grid (2 columns x 3 rows with larger 26px directory names) -->
+  <!-- Project Grid (2 columns x 3 rows) -->
   <g style="opacity:0;animation:fade .45s 4.75s forwards">
-    <text x="94" y="438" class="dir">medcore/</text>
-    <text x="275" y="438" class="o">hospital roles &amp; booking</text>
-    <text x="840" y="438" class="dir">vantage/</text>
-    <text x="1005" y="438" class="o">naira car pricing</text>
+    <text x="94" y="425" class="dir">medcore/</text>
+    <text x="245" y="425" class="o">hospital roles &amp; booking</text>
+    <text x="820" y="425" class="dir">vantage/</text>
+    <text x="970" y="425" class="o">naira car pricing</text>
   </g>
 
   <g style="opacity:0;animation:fade .45s 5.0s forwards">
-    <text x="94" y="480" class="dir">codeingot/</text>
-    <text x="275" y="480" class="o">guided lessons + editor</text>
-    <text x="840" y="480" class="dir">dars/</text>
-    <text x="1005" y="480" class="o">school + madrasah site</text>
+    <text x="94" y="463" class="dir">codeingot/</text>
+    <text x="245" y="463" class="o">guided lessons + editor</text>
+    <text x="820" y="463" class="dir">dars/</text>
+    <text x="970" y="463" class="o">school + madrasah site</text>
   </g>
 
   <g style="opacity:0;animation:fade .45s 5.25s forwards">
-    <text x="94" y="522" class="dir">sungrid/</text>
-    <text x="275" y="522" class="o">solar sizing + catalogue</text>
-    <text x="840" y="522" class="dir">sosa/</text>
-    <text x="1005" y="522" class="o">alumni platform</text>
+    <text x="94" y="501" class="dir">sungrid/</text>
+    <text x="245" y="501" class="o">solar sizing + catalogue</text>
+    <text x="820" y="501" class="dir">sosa/</text>
+    <text x="970" y="501" class="o">alumni platform</text>
   </g>
 
   <!-- Command 4: echo $STATUS -->
   <g style="opacity:0;animation:show 0s 5.55s forwards">
-    <text x="64" y="587" class="p">❯</text>
-    <text x="94" y="587" class="c" clip-path="url(#clip4)">echo $STATUS</text>
-    <rect class="caret" x="94" y="563" width="13" height="28" fill="#d2fb50" style="opacity:0;animation:caret 1.0s steps(12) 5.55s;--d:171px"/>
+    <text x="64" y="562" class="p">❯</text>
+    <text x="94" y="562" class="c" clip-path="url(#clip4)">echo $STATUS</text>
+    <rect class="caret" x="94" y="538" width="13" height="28" fill="#d2fb50" style="opacity:0;animation:caret 1.0s steps(12) 5.55s;--d:171px"/>
   </g>
-  <text x="94" y="631" class="h" style="opacity:0;animation:fade .45s 6.55s forwards">
+  <text x="94" y="606" class="h" style="opacity:0;animation:fade .45s 6.55s forwards">
     Open to frontend roles &amp; freelance work. Let's build something.
   </text>
 
   <!-- Final Idle Prompt -->
   <g style="opacity:0;animation:show 0s 6.85s forwards">
-    <text x="64" y="671" class="p">❯</text>
-    <rect x="94" y="647" width="13" height="28" fill="#d2fb50" class="blink"/>
+    <text x="64" y="646" class="p">❯</text>
+    <rect x="94" y="622" width="13" height="28" fill="#d2fb50" class="blink"/>
   </g>
 </svg>
